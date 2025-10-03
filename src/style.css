@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+* {
+  color: #333 !important;
+}
+
+.p-paginator {
+  @apply !bg-white border !border-gray-200 rounded-lg p-2;
+}
+
+.p-paginator .p-paginator-page,
+.p-paginator .p-paginator-prev,
+.p-paginator .p-paginator-next {
+  @apply !text-gray-700;
+}
+
+/* Khi chọn trang */
+.p-paginator .p-paginator-page.p-highlight {
+  @apply !bg-blue-500 !text-white;
+}
+
+/* Ghi đè hover */
+.p-paginator .p-paginator-page:hover,
+.p-paginator .p-paginator-prev:hover,
+.p-paginator .p-paginator-next:hover {
+  @apply !bg-blue-100 !text-blue-700;
+}
+
+/* Table wrapper */
+.p-datatable {
+  @apply !bg-white;
+}
+
+/* Header */
+.p-datatable .p-datatable-thead > tr > th {
+  @apply !bg-white text-gray-700;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  @apply !bg-white text-gray-700;
+}
+
+/* Row hover */
+.p-datatable .p-datatable-tbody > tr:hover {
+  @apply !bg-gray-50;
+}
